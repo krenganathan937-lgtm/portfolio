@@ -1,0 +1,288 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f4f7fc;
+    color:#333;
+}
+
+/* Navigation */
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 80px;
+    background:#0f172a;
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+.logo{
+    color:white;
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:17px;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#60a5fa;
+}
+
+/* Hero Section */
+
+.hero{
+    min-height:90vh;
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    padding:50px;
+}
+
+.content{
+    width:50%;
+}
+
+.hero h1{
+    font-size:60px;
+    color:#0f172a;
+}
+
+.hero h3{
+    font-size:30px;
+    color:#2563eb;
+    margin:15px 0;
+}
+
+.hero p{
+    font-size:18px;
+    line-height:1.8;
+}
+
+button{
+    margin-top:25px;
+    padding:12px 25px;
+    border:none;
+    background:#2563eb;
+    color:white;
+    font-size:16px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#1d4ed8;
+}
+
+/* Profile Image */
+
+.profile img{
+    width:320px;
+    height:320px;
+    border-radius:50%;
+    object-fit:cover;
+    border:6px solid #2563eb;
+    box-shadow:0px 0px 25px rgba(37,99,235,0.4);
+    transition:0.5s;
+}
+
+.profile img:hover{
+    transform:scale(1.05);
+}
+
+/* Sections */
+
+section{
+    padding:80px;
+}
+
+section h2{
+    text-align:center;
+    font-size:36px;
+    margin-bottom:30px;
+    color:#0f172a;
+}
+
+/* About */
+
+#about p{
+    text-align:center;
+    max-width:900px;
+    margin:auto;
+    line-height:1.8;
+    font-size:18px;
+}
+
+/* Skills */
+
+.skills{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.skills span{
+    background:#2563eb;
+    color:white;
+    padding:12px 22px;
+    border-radius:25px;
+    transition:0.3s;
+}
+
+.skills span:hover{
+    transform:translateY(-5px);
+}
+
+/* Projects */
+
+.card{
+    width:80%;
+    margin:25px auto;
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0px 4px 15px rgba(0,0,0,0.1);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    color:#2563eb;
+    margin-bottom:10px;
+}
+
+.card p{
+    line-height:1.7;
+}
+
+/* Contact */
+
+#contact{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+}
+
+#contact h2{
+    color:white;
+}
+
+#contact p{
+    margin:15px 0;
+    font-size:18px;
+}
+
+/* Footer */
+
+footer{
+    background:#020617;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* Responsive Design */
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+        gap:15px;
+        padding:20px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero{
+        flex-direction:column-reverse;
+        text-align:center;
+        padding:30px;
+    }
+
+    .content{
+        width:100%;
+    }
+
+    .hero h1{
+        font-size:42px;
+    }
+
+    .hero h3{
+        font-size:24px;
+    }
+
+    .profile img{
+        width:250px;
+        height:250px;
+        margin-bottom:30px;
+    }
+
+    section{
+        padding:50px 20px;
+    }
+
+    .card{
+        width:100%;
+    }
+}
+.btn{
+    display:inline-block;
+    margin-top:15px;
+    padding:10px 20px;
+    background:#2563eb;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+.btn:hover{
+    background:#1d4ed8;
+}
+.resume-btn{
+    display:inline-block;
+    margin-top:15px;
+    padding:10px 20px;
+    background:#2563eb;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+.resume-btn:hover{
+    background:#1d4ed8;
+    transform:translateY(-3px);
+}
+
+#education .card{
+    width:70%;
+    margin:20px auto;
+}
